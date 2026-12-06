@@ -1,0 +1,16 @@
+{
+  "id": "picnic",
+  "title": "The Picnic",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["爸", "妈"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "It is a sunny day. 爸 and 妈 pack a picnic."},
+    {"type": "text", "image": "p2.webp", "text": "The boy and his shark help. But the basket has a hole!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The basket wants eggs. Help fill it.", "item": "egg"},
+    {"type": "text", "image": "p4.webp", "text": "妈 fixes the hole. 爸 gets the map."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to follow the map.", "prefer": {"1": ["map", "van"], "2": ["stop", "trip"], "4": ["road", "lake"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right name card for the picnic."},
+    {"type": "text", "image": "p7.webp", "text": "They sit on the hill. 爸, 妈, the boy and the shark. Yum!"}
+  ]
+}

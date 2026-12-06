@@ -1,0 +1,16 @@
+{
+  "id": "hide",
+  "title": "Hide and Seek",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["目", "耳"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark play hide and seek."},
+    {"type": "text", "image": "p2.webp", "text": "The boy shuts his 目 and counts."},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "Count with the boy. Help him with the stars.", "item": "star"},
+    {"type": "text", "image": "p4.webp", "text": "He looks and looks. No shark! Then his 耳 hears a giggle."},
+    {"type": "challenge", "image": "p5.webp", "subject": "chinese", "intro": "Pick the right clue to find the shark."},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to look in the right spot.", "prefer": {"1": ["pot", "log", "bed"], "2": ["spot", "step"], "4": ["play", "nose"]}},
+    {"type": "text", "image": "p7.webp", "text": "The shark is in the big pot! Good 目, good 耳. Now it is the shark's turn."}
+  ]
+}

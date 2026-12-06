@@ -1,0 +1,16 @@
+{
+  "id": "fishbird",
+  "title": "Fish and Bird",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["鱼", "鸟"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A little 鸟 sits in a tree by the pond."},
+    {"type": "text", "image": "p2.webp", "text": "A little 鱼 swims in the pond. They want to be friends."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word so they can say hi.", "prefer": {"1": ["yes", "net", "zip"], "2": ["fish", "swim", "chin"], "4": ["say", "play"]}},
+    {"type": "text", "image": "p4.webp", "text": "But the 鸟 can not swim, and the 鱼 can not fly."},
+    {"type": "challenge", "image": "p5.webp", "subject": "chinese", "intro": "Pick the right card for each friend."},
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "The friends want shells for a gift. Help them.", "item": "shell"},
+    {"type": "text", "image": "p7.webp", "text": "The shark has a plan: a boat for the 鸟! Now the 鸟 and the 鱼 play all day."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "seed",
+  "title": "The Little Seed",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["木", "土"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The shark finds a little seed in the sand."},
+    {"type": "text", "image": "p2.webp", "text": "They dig a hole in the 土 and pop the seed in."},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The seed wants water. Help give it drops.", "item": "drop"},
+    {"type": "text", "image": "p4.webp", "text": "It grows and grows. Now it is a big 木!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "chinese", "intro": "Pick the right tag for the garden."},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to pick the fruit.", "prefer": {"1": ["pot", "mud", "log"], "2": ["plum", "grab"], "4": ["tree", "seed"]}},
+    {"type": "text", "image": "p7.webp", "text": "Red apples hang on the 木. Yum! Thank you, little seed."}
+  ]
+}

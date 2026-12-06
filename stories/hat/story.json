@@ -1,0 +1,16 @@
+{
+  "id": "hat",
+  "title": "The Lost Hat",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["大", "小"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "Whoosh! The wind takes the shark's hat."},
+    {"type": "text", "image": "p2.webp", "text": "They run to the pond. A 大 frog has the hat!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The frog wants shells. Help the frog.", "item": "shell"},
+    {"type": "text", "image": "p4.webp", "text": "The frog is glad. But now the hat is stuck in a net."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to open the net.", "prefer": {"1": ["hat", "fox"], "2": ["frog", "fish"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right rock to hop back."},
+    {"type": "text", "image": "p7.webp", "text": "The hat is back! A 小 fish jumps for joy."}
+  ]
+}

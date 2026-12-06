@@ -1,0 +1,16 @@
+{
+  "id": "sky",
+  "title": "Up in the Sky",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["日", "天"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "It is a hot day. The 日 is big and bright."},
+    {"type": "text", "image": "p2.webp", "text": "The boy and his shark look up at the blue 天."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word to make a sun hat.", "prefer": {"1": ["hat", "sun"], "2": ["flag", "snap"], "4": ["day", "kite"]}},
+    {"type": "text", "image": "p4.webp", "text": "A big balloon comes down. A bear says, Hop in!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The balloon wants stars to go up. Help the bear.", "item": "star"},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right flag for the trip."},
+    {"type": "text", "image": "p7.webp", "text": "Up they go, up in the 天, close to the 日. What a day!"}
+  ]
+}

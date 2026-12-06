@@ -1,0 +1,16 @@
+{
+  "id": "nest",
+  "title": "The Egg Nest",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["一", "二"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark see a nest in a tree."},
+    {"type": "text", "image": "p2.webp", "text": "一 egg is in the nest. But 二 eggs fell out!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right sign to find the eggs."},
+    {"type": "text", "image": "p4.webp", "text": "The eggs are by a log. A red fox sits on the log."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word and the fox will help.", "prefer": {"1": ["fox", "dog"], "2": ["stop", "drum"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "The fox wants apples. Help the fox.", "item": "apple"},
+    {"type": "text", "image": "p7.webp", "text": "The fox helps. The eggs go back. Crack! Baby birds!"}
+  ]
+}

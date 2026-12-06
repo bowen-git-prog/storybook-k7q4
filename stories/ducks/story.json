@@ -1,0 +1,16 @@
+{
+  "id": "ducks",
+  "title": "The Duck Pond",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["四", "五"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark sit by the duck pond."},
+    {"type": "text", "image": "p2.webp", "text": "四 little ducks swim by. Quack, quack!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The ducks want apples. Help feed them.", "item": "apple"},
+    {"type": "text", "image": "p4.webp", "text": "Look! One more duck. Now it is 五 ducks."},
+    {"type": "challenge", "image": "p5.webp", "subject": "chinese", "intro": "Pick the right number for the ducks."},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to call the ducks.", "prefer": {"1": ["bug", "mud", "yes"], "2": ["duck", "swim"], "4": ["lake", "five"]}},
+    {"type": "text", "image": "p7.webp", "text": "At night 五 ducks nap in a row. Shh! Good night, ducks."}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sample",
+  "title": "The Big Red Door",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["山", "水"],
+  "pages": [
+    { "type": "text", "image": "p1.webp", "text": "The sun is hot. A boy and his little shark want a swim." },
+    { "type": "text", "image": "p2.webp", "text": "They see a big red door. It is shut! It wants three magic words." },
+    { "type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Make the magic words.",
+      "questions": [
+        { "play": "buildWord", "word": "sun" },
+        { "play": "buildWord", "word": "bug" },
+        { "play": "buildWord", "word": "yes" }
+      ] },
+    { "type": "text", "image": "p4.webp", "text": "The door is open! Look, a tall mountain. A bug sits on top. It is too hungry to talk." },
+    { "type": "challenge", "image": "p5.webp", "subject": "math", "intro": "Feed the bug. Fill the basket!", "item": "apple",
+      "questions": [
+        { "play": "fillCount", "need": 3, "have": 0, "slots": true },
+        { "play": "fillCount", "need": 5, "have": 2, "slots": true },
+        { "play": "fillCount", "need": 6, "have": 3, "slots": true }
+      ] },
+    { "type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "One path goes to the mountain. One goes to the water. The signs are blank. Write them!",
+      "questions": [
+        { "play": "traceHanzi", "char": "山", "help": 1 },
+        { "play": "traceHanzi", "char": "水", "help": 1 },
+        { "play": "hearHanzi", "char": "水", "options": ["山", "水"] }
+      ] },
+    { "type": "text", "image": "p7.webp", "text": "This way to the water! Splash! Thank you, little bug." }
+  ]
+}

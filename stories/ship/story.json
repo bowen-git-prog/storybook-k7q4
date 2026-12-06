@@ -1,0 +1,16 @@
+{
+  "id": "ship",
+  "title": "The Old Ship",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["三", "人"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark find an old ship on the sand."},
+    {"type": "text", "image": "p2.webp", "text": "三 crabs sit on the ship. They look sad."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word to fix the ship.", "prefer": {"1": ["bed", "cup"], "2": ["ship", "crab"]}},
+    {"type": "text", "image": "p4.webp", "text": "The ship can go! But the crabs want a gift for the trip."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The crabs want stars. Help the crabs.", "item": "star"},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right flag to set sail."},
+    {"type": "text", "image": "p7.webp", "text": "Off they go! 三 crabs, a shark, and one 人. What a trip!"}
+  ]
+}

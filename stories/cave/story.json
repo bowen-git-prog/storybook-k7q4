@@ -1,0 +1,16 @@
+{
+  "id": "cave",
+  "title": "The Dark Cave",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["火", "月"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his little shark find a big cave."},
+    {"type": "text", "image": "p2.webp", "text": "It is dark in the cave. A box sits on a rock."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word to open the box.", "prefer": {"1": ["cup", "hat"], "2": ["drum", "stop"]}},
+    {"type": "text", "image": "p4.webp", "text": "In the box is a lamp. Now they have 火! Bats nap on top."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The bats want stars. Help the bats.", "item": "star"},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right mark on the cave wall."},
+    {"type": "text", "image": "p7.webp", "text": "They step out. The 月 is up. Good night, bats!"}
+  ]
+}

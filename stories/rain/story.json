@@ -1,0 +1,16 @@
+{
+  "id": "rain",
+  "title": "The Rain Cloud",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["云", "雨"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A little grey 云 is sad. It can not rain."},
+    {"type": "text", "image": "p2.webp", "text": "The garden is dry. The plants hang down."},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right sign to call the rain."},
+    {"type": "text", "image": "p4.webp", "text": "The shark has a plan. Tickle the cloud!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to make it drip.", "prefer": {"1": ["cup", "mud", "pot"], "2": ["drum", "clap"], "4": ["rain", "wait"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "The plants want water. Help the cloud give drops.", "item": "drop"},
+    {"type": "text", "image": "p7.webp", "text": "Ha ha ha! Down comes the 雨. The 云 is glad, and the garden is wet."}
+  ]
+}

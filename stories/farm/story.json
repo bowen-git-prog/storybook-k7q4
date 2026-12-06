@@ -1,0 +1,16 @@
+{
+  "id": "farm",
+  "title": "The Farm",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["牛", "羊"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark visit a farm."},
+    {"type": "text", "image": "p2.webp", "text": "A 牛 says moo. A 羊 says baa. But the gate is open!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right name for each animal."},
+    {"type": "text", "image": "p4.webp", "text": "The 羊 runs up the hill. The 牛 runs to the pond."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The cow wants apples to come back. Help her.", "item": "apple"},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to shut the gate.", "prefer": {"1": ["pen", "hen", "pig"], "2": ["stop", "that"], "4": ["home", "wait"]}},
+    {"type": "text", "image": "p7.webp", "text": "The 牛 and the 羊 are back in the pen. Moo! Baa! Good job."}
+  ]
+}

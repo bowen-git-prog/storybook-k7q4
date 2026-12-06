@@ -1,0 +1,16 @@
+{
+  "id": "steps",
+  "title": "Ten Steps",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["十", "门"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "At the top of the hill is a little house with a blue 门."},
+    {"type": "text", "image": "p2.webp", "text": "十 steps go up to the 门. Up they go!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The steps want stars to light the way. Help them.", "item": "star"},
+    {"type": "text", "image": "p4.webp", "text": "Knock, knock! Who is in? The 门 is shut."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to open the door.", "prefer": {"1": ["yes", "hen", "pin"], "2": ["step", "this"], "4": ["home", "wait"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right sign for the house."},
+    {"type": "text", "image": "p7.webp", "text": "The 门 opens. It is a party! 十 friends say, Surprise!"}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "updown",
+  "title": "Up and Down",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["上", "下"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark see a red kite. It is stuck 上 in a tree!"},
+    {"type": "text", "image": "p2.webp", "text": "A kitten is up there too. It can not get 下."},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right arrow to help the kitten."},
+    {"type": "text", "image": "p4.webp", "text": "The boy gets a long ladder. Up he goes, step by step."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The kitten wants apples. Help the kitten.", "item": "apple"},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to call the kitten.", "prefer": {"1": ["cat", "hat"], "2": ["stop", "step"]}},
+    {"type": "text", "image": "p7.webp", "text": "The kitten hops 下. The kite goes 上, up in the sky. Hooray!"}
+  ]
+}

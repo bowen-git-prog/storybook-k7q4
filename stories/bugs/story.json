@@ -1,0 +1,16 @@
+{
+  "id": "bugs",
+  "title": "The Bug Band",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["六", "七"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark hear a hum in the grass."},
+    {"type": "text", "image": "p2.webp", "text": "It is a bug band! 六 bugs play the drum."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word to join the band.", "prefer": {"1": ["bug", "bat", "pin"], "2": ["drum", "clap"], "4": ["play", "game"]}},
+    {"type": "text", "image": "p4.webp", "text": "One more bug hops in with a bell. Now 七 bugs play."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The bugs want stars for the show. Help them.", "item": "star"},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right number for the band."},
+    {"type": "text", "image": "p7.webp", "text": "六 drums, 七 bugs, and one big clap. What a show!"}
+  ]
+}

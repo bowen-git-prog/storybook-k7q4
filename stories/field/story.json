@@ -1,0 +1,16 @@
+{
+  "id": "field",
+  "title": "The Big Field",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["马", "田"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A brown 马 stands at the gate. It wants to run."},
+    {"type": "text", "image": "p2.webp", "text": "The 田 is big and green. But it is full of rocks."},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The horse wants carrots. Help feed it.", "item": "carrot"},
+    {"type": "text", "image": "p4.webp", "text": "The boy and his shark push the rocks away."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to open the gate.", "prefer": {"1": ["log", "mud", "yes"], "2": ["trip", "step"], "4": ["road", "game"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right sign for the gate."},
+    {"type": "text", "image": "p7.webp", "text": "Clip, clop! The 马 runs and runs in the big 田."}
+  ]
+}

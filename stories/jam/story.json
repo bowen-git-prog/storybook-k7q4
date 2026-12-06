@@ -1,0 +1,16 @@
+{
+  "id": "jam",
+  "title": "The Jam Jar",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["口", "手"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "Mmm! The boy sees a big jar of red jam."},
+    {"type": "text", "image": "p2.webp", "text": "He dips his 手 in. Oh no! It is stuck!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Find the word to get the hand out.", "prefer": {"1": ["jam", "cup", "lip"], "2": ["stop", "grab"], "4": ["wait", "soap"]}},
+    {"type": "text", "image": "p4.webp", "text": "Pop! Jam is on his 口 and jam is on his 手."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The shark wants apples with jam. Help share.", "item": "apple"},
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Pick the right label for the jar."},
+    {"type": "text", "image": "p7.webp", "text": "They wash up. A clean 手, a clean 口, and a big grin."}
+  ]
+}

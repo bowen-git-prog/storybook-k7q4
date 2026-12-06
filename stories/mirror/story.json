@@ -1,0 +1,16 @@
+{
+  "id": "mirror",
+  "title": "Me and You",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["我", "你"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The shark finds a big mirror in the attic."},
+    {"type": "text", "image": "p2.webp", "text": "The boy looks in. That is 我! says the boy."},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right tag for each friend."},
+    {"type": "text", "image": "p4.webp", "text": "The shark looks in. Who is that? That is 你! says the boy."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "Find the word to make a funny face.", "prefer": {"1": ["lip", "hat", "zip"], "2": ["chin", "snap"], "4": ["nose", "play"]}},
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "The friends want stars for the mirror. Help them.", "item": "star"},
+    {"type": "text", "image": "p7.webp", "text": "我 and 你. You and me. Best friends!"}
+  ]
+}
