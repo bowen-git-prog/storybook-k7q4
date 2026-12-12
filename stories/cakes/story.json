@@ -1,0 +1,16 @@
+{
+  "id": "cakes",
+  "title": "The Cake Shop",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["八", "九"],
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and his shark go to the cake shop."},
+    {"type": "text", "image": "p2.webp", "text": "八 cakes sit on the shelf. Yum!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Pick the right number for the cakes."},
+    {"type": "text", "image": "p4.webp", "text": "The baker brings one more. Now it is 九 cakes!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The baker wants eggs for a big cake. Help him.", "item": "egg"},
+    {"type": "challenge", "image": "p6.webp", "subject": "english", "intro": "Find the word to pay for the cake.", "prefer": {"1": ["cup", "jam", "yes"], "2": ["shop", "chip"], "4": ["cake", "wait"]}},
+    {"type": "text", "image": "p7.webp", "text": "八 for the shop, and number 九 is for you! Thank you, baker."}
+  ]
+}

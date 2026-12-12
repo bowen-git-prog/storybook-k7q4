@@ -1,0 +1,25 @@
+{
+ "home": "carefree.mp3",
+ "books": {
+  "sample": "village-consort.mp3",
+  "cave": "enchanted-valley.mp3",
+  "hat": "fluffing-a-duck.mp3",
+  "nest": "morning.mp3",
+  "ship": "island-meet.mp3",
+  "updown": "glitter-blast.mp3",
+  "seed": "somewhere-sunny.mp3",
+  "sky": "life-of-riley.mp3",
+  "rain": "clear-waters.mp3",
+  "jam": "cheery-monday.mp3",
+  "hide": "marty-gots-a-plan.mp3",
+  "farm": "cattails.mp3",
+  "field": "still-pickin.mp3",
+  "fishbird": "daily-beetle.mp3",
+  "picnic": "easy-lemon.mp3",
+  "mirror": "heartwarming.mp3",
+  "ducks": "teddy-bear-waltz.mp3",
+  "bugs": "march-of-the-spoons.mp3",
+  "cakes": "carpe-diem.mp3",
+  "steps": "fretless.mp3"
+ }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cave",
+  "title": "The Dark Cave",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["火", "月"],
+  "poem": {
+    "title": "枫桥夜泊",
+    "dynasty": "唐",
+    "author": "张继",
+    "image": "poem.webp",
+    "lines": ["月落乌啼霜满天，", "江枫渔火对愁眠。", "姑苏城外寒山寺，", "夜半钟声到客船。"],
+    "pinyin": ["yuè luò wū tí shuāng mǎn tiān", "jiāng fēng yú huǒ duì chóu mián", "gū sū chéng wài hán shān sì", "yè bàn zhōng shēng dào kè chuán"],
+    "alive": [
+      { "region": [0.42, 0.0, 0.58, 0.3], "effect": "glow" },
+      { "region": [0.44, 0.72, 0.56, 0.25], "effect": "ripple" },
+      { "region": [0.22, 0.26, 0.78, 0.2], "effect": "mist" },
+      { "region": [0.56, 0.5, 0.44, 0.2], "effect": "glow" }
+    ]
+  },
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A boy and his little shark want to go home. The only way is this cave. It may be dark!"},
+    {"type": "text", "image": "p2.webp", "text": "It is so dark in the cave! They cannot see the way. Look, a box on a rock."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Maybe there is a light inside! Make the magic words to open the box.", "questions": [
+        {"play": "buildWord", "word": "sun", "about": "The sun is the big light in the sky."},
+        {"play": "buildWord", "word": "nap", "about": "A nap is a short sleep."},
+        {"play": "buildWord", "word": "bat", "about": "A bat flies at night and sleeps upside down."}
+      ] },
+    {"type": "text", "image": "p4.webp", "text": "The boy finds a lamp with a warm fire! Which way is out? Three bats nap up high."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The bats know the way out! They need stars to show it. Count out the stars!", "item": "star", "questions": [
+        {"play": "fillCount", "need": 4, "have": 1},
+        {"play": "fillCount", "need": 6, "have": 2},
+        {"play": "fillCount", "need": 8, "have": 3}
+      ] },
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Stars are up! The sky needs a moon. Write fire and moon!", "questions": [
+        {"play": "traceHanzi", "char": "火", "help": 1},
+        {"play": "traceHanzi", "char": "月", "help": 1},
+        {"play": "hearHanzi", "char": "月", "options": ["火", "月"]}
+      ] },
+    {"type": "text", "image": "p7.webp", "text": "Up goes the moon, and they see the way home. Bye, bats! The lamp is yours now."}
+  ]
+}

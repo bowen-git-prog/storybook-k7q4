@@ -1,0 +1,42 @@
+{
+  "id": "hat",
+  "title": "The Lost Hat",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["大", "小"],
+  "poem": {
+    "title": "回乡偶书",
+    "dynasty": "唐",
+    "author": "贺知章",
+    "image": "poem.webp",
+    "lines": ["少小离家老大回，", "乡音无改鬓毛衰。", "儿童相见不相识，", "笑问客从何处来。"],
+    "pinyin": ["shào xiǎo lí jiā lǎo dà huí", "xiāng yīn wú gǎi bìn máo shuāi", "ér tóng xiāng jiàn bù xiāng shí", "xiào wèn kè cóng hé chù lái"],
+    "alive": [
+      { "region": [0.53, 0.28, 0.2, 0.29], "effect": "glow" },
+      { "region": [0.3, 0.04, 0.7, 0.2], "effect": "mist" },
+      { "region": [0.74, 0.3, 0.26, 0.28], "effect": "glow" },
+      { "region": [0.24, 0.42, 0.28, 0.12], "effect": "glow" }
+    ]
+  },
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A boy and his little shark play in the sun. Whoosh! The wind takes the shark's orange hat!"},
+    {"type": "text", "image": "p2.webp", "text": "They follow the hat to a pond. A big frog has it on!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "math", "intro": "The frog is too hungry to hop. Catch bugs for him to eat!", "item": "bug", "questions": [
+        {"play": "fillCount", "need": 5, "have": 2},
+        {"play": "fillCount", "need": 7, "have": 3},
+        {"play": "fillCount", "need": 9, "have": 4}
+      ] },
+    {"type": "text", "image": "p4.webp", "text": "Yum! The frog takes one big hop out of the pond. The hat flies into a net on a pole!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "The net on the pole holds the hat tight. Make the three magic words to open it!", "questions": [
+        {"play": "buildWord", "word": "net", "about": "A net has lots of little holes."},
+        {"play": "buildWord", "word": "pad", "about": "A lily pad is a leaf on a pond."},
+        {"play": "buildWord", "word": "hat", "about": "A hat goes on your head."}
+      ] },
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "The net opens! Which hops keep the hat safe? Write big and small!", "questions": [
+        {"play": "traceHanzi", "char": "大", "help": 1},
+        {"play": "traceHanzi", "char": "小", "help": 1},
+        {"play": "hearHanzi", "char": "小", "options": ["大", "小"]}
+      ] },
+    {"type": "text", "image": "p7.webp", "text": "Small hops keep the hat safe. Now it is back on the little shark! A small fish is happy too."}
+  ]
+}

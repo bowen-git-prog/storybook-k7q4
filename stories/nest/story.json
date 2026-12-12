@@ -1,0 +1,42 @@
+{
+  "id": "nest",
+  "title": "The Egg Nest",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["一", "二"],
+  "poem": {
+    "title": "山村咏怀",
+    "dynasty": "宋",
+    "author": "邵雍",
+    "image": "poem.webp",
+    "lines": ["一去二三里，", "烟村四五家。", "亭台六七座，", "八九十枝花。"],
+    "pinyin": ["yí qù èr sān lǐ", "yān cūn sì wǔ jiā", "tíng tái liù qī zuò", "bā jiǔ shí zhī huā"],
+    "alive": [
+      { "region": [0.34, 0.4, 0.36, 0.32], "effect": "glow" },
+      { "region": [0.44, 0.17, 0.52, 0.2], "effect": "mist" },
+      { "region": [0.06, 0.28, 0.6, 0.22], "effect": "glow" },
+      { "region": [0.56, 0.64, 0.44, 0.36], "effect": "glow" }
+    ]
+  },
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A boy and his little shark see a nest. It looks empty! Where are the eggs?"},
+    {"type": "text", "image": "p2.webp", "text": "The nest has one egg. Two of the three eggs are gone! They are not on the grass."},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "Two empty signs! Write one and two. Then pick the sign for two eggs.", "questions": [
+        {"play": "traceHanzi", "char": "一", "help": 1},
+        {"play": "traceHanzi", "char": "二", "help": 1},
+        {"play": "hearHanzi", "char": "二", "options": ["一", "二"]}
+      ] },
+    {"type": "text", "image": "p4.webp", "text": "Here are the two eggs! They are cold. A fox on the log has a warm tail."},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "The fox can warm the eggs with its tail. Make three magic words for the fox!", "questions": [
+        {"play": "buildWord", "word": "sun", "about": "The sun is the big light in the sky."},
+        {"play": "buildWord", "word": "log", "about": "A log is a big piece of a tree."},
+        {"play": "buildWord", "word": "red", "about": "Red is the color of an apple."}
+      ] },
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "The fox will help, but it is so hungry! Count out red apples for the fox!", "item": "apple", "questions": [
+        {"play": "fillCount", "need": 5, "have": 2},
+        {"play": "fillCount", "need": 7, "have": 3},
+        {"play": "fillCount", "need": 9, "have": 4}
+      ] },
+    {"type": "text", "image": "p7.webp", "text": "All three eggs are back in the nest. Crack, and three baby birds pop out! Thank you, fox!"}
+  ]
+}

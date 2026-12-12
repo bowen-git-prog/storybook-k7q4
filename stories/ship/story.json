@@ -1,0 +1,42 @@
+{
+  "id": "ship",
+  "title": "The Old Ship",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["三", "人"],
+  "poem": {
+    "title": "黄鹤楼送孟浩然之广陵",
+    "dynasty": "唐",
+    "author": "李白",
+    "image": "poem.webp",
+    "lines": ["故人西辞黄鹤楼，", "烟花三月下扬州。", "孤帆远影碧空尽，", "唯见长江天际流。"],
+    "pinyin": ["gù rén xī cí huáng hè lóu", "yān huā sān yuè xià yáng zhōu", "gū fān yuǎn yǐng bì kōng jìn", "wéi jiàn cháng jiāng tiān jì liú"],
+    "alive": [
+      { "region": [0.02, 0.03, 0.28, 0.32], "effect": "glow" },
+      { "region": [0.28, 0.27, 0.72, 0.17], "effect": "mist" },
+      { "region": [0.42, 0.02, 0.58, 0.24], "effect": "drift" },
+      { "region": [0.42, 0.45, 0.58, 0.42], "effect": "ripple" }
+    ]
+  },
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "A boy and his little shark find an old ship. They hear someone inside. Someone wants to go home."},
+    {"type": "text", "image": "p2.webp", "text": "Three sad little crabs miss their mom. Home is far over the sea. The old ship cannot sail."},
+    {"type": "challenge", "image": "p3.webp", "subject": "english", "intro": "The ship has a big hole! Make the magic words to fix it.", "questions": [
+        {"play": "buildWord", "word": "leg", "about": "You walk and run with your legs."},
+        {"play": "buildWord", "word": "lid", "about": "A lid goes on top of a pot."},
+        {"play": "buildWord", "word": "tap", "about": "A tap is a soft little knock."}
+      ] },
+    {"type": "text", "image": "p4.webp", "text": "Tap, tap, tap! The ship is fixed, and the crabs are happy."},
+    {"type": "challenge", "image": "p5.webp", "subject": "math", "intro": "Mom loves shells! Each crab wants some for her. Help count them out!", "item": "shell", "questions": [
+        {"play": "fillCount", "need": 5, "have": 2},
+        {"play": "fillCount", "need": 7, "have": 3},
+        {"play": "fillCount", "need": 9, "have": 4}
+      ] },
+    {"type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "Tell Mom who is coming! Three crabs, and one person to help. Write three and person on the flags!", "questions": [
+        {"play": "traceHanzi", "char": "三", "help": 1},
+        {"play": "traceHanzi", "char": "人", "help": 1},
+        {"play": "hearHanzi", "char": "三", "options": ["三", "人"]}
+      ] },
+    {"type": "text", "image": "p7.webp", "text": "Up goes the flag! The boy turns the big wheel. Three happy crabs sail home to Mom!"}
+  ]
+}

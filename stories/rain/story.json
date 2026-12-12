@@ -1,0 +1,185 @@
+{
+  "id": "rain",
+  "title": "The Rain Cloud",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["云", "雨"],
+  "poem": {
+    "title": "春晓",
+    "dynasty": "唐",
+    "author": "孟浩然",
+    "image": "poem.webp",
+    "lines": ["春眠不觉晓，", "处处闻啼鸟。", "夜来风雨声，", "花落知多少。"],
+    "pinyin": ["chūn mián bù jué xiǎo", "chù chù wén tí niǎo", "yè lái fēng yǔ shēng", "huā luò zhī duō shǎo"],
+    "alive": [
+      {"region": [0.6, 0.24, 0.22, 0.16], "effect": "glow"},
+      {"region": [0.19, 0.03, 0.19, 0.1], "effect": "glow"},
+      {"region": [0.15, 0.8, 0.7, 0.18], "effect": "ripple"},
+      {"region": [0.44, 0.72, 0.24, 0.12], "effect": "glow"}
+    ]
+  },
+  "pages": [
+    {"type": "text", "image": "p1.webp", "text": "The boy and the little shark see a sad cloud. It wants to rain, but it cannot."},
+    {"type": "text", "image": "p2.webp", "text": "The garden is so dry. The plants hang down. The boy has no water left!"},
+    {"type": "challenge", "image": "p3.webp", "subject": "chinese", "intro": "The boy makes two signs to ask for rain. Write cloud and rain on them!", "questions": [
+        {"play": "traceHanzi", "char": "云", "help": 1},
+        {"play": "traceHanzi", "char": "雨", "help": 1},
+        {"play": "hearHanzi", "char": "云", "options": ["雨", "云"]}
+      ],
+      "moment": {
+        "pieces": {
+          "signL": {"img": "m-signL.webp", "box": [0.59738, 0.60129, 0.17749, 0.22192], "crop": true, "gone": "m-signL-gone.webp", "pivot": [0.68646, 0.80847], "group": "signL"},
+          "signR": {"img": "m-signR.webp", "box": [0.76657, 0.55341, 0.20028, 0.26059], "crop": true, "gone": "m-signR-gone.webp", "pivot": [0.86602, 0.79006], "group": "signR"},
+          "cloud3": {"img": "m-cloud3.webp", "box": [0.42334, 0.01565, 0.20235, 0.12707], "crop": true, "gone": "m-cloud3-gone.webp", "pivot": [0.52348, 0.08103]},
+          "puffA": {"img": "m-cloud3.webp", "box": [0.42334, 0.01565, 0.20235, 0.12707], "crop": true, "pivot": [0.52348, 0.08103], "scale": 0.2, "place": [0.75967, 0.46501]},
+          "puffB": {"img": "m-cloud3.webp", "box": [0.42334, 0.01565, 0.20235, 0.12707], "crop": true, "pivot": [0.52348, 0.08103], "scale": 0.18, "place": [0.8011, 0.46961]},
+          "feather": {"img": "m-feather5.webp", "box": [0.62914, 0.21547, 0.0587, 0.15838], "crop": true, "pivot": [0.67749, 0.36556], "place": [0.46961, 0.63536], "rot": 33, "scale": 1.4},
+          "shark3": {"img": "m-shark3.webp", "box": [0.25829, 0.46685, 0.22859, 0.29282], "crop": true, "gone": "m-shark3-gone.webp", "pivot": [0.37293, 0.64457]}
+        },
+        "places": {"charL": [0.68646, 0.71087], "charR": [0.86602, 0.67864], "chipsL": [0.68646, 0.77901], "chipsR": [0.86602, 0.75138]},
+        "each": [
+          [{"at": 0, "do": "fly", "from": "written", "to": "charL", "land": "stamp", "size": 0.088, "into": "signL", "img": "m-carvedYun.webp", "hit": "tok"},
+            {"at": 480, "do": "swing", "piece": "signL", "about": [0.68646, 0.80847], "angle": 2.4, "cycles": 2, "ms": 420, "sound": "creakS", "whole": true},
+            {"at": 480, "do": "chips", "to": "chipsL", "n": 2, "ms": 420},
+            {"at": 80, "do": "tween", "piece": "cloud3", "about": [0.52348, 0.08103], "ms": 700, "keys": [[0, 0.0, 0.0, 0, 1.0, 1.0], [1, 0.0221, 0.05709, 0, 1.04, 1.04, "inout"]], "keep": true, "whole": true}],
+          [{"at": 0, "do": "fly", "from": "written", "to": "charR", "land": "stamp", "size": 0.1, "into": "signR", "img": "m-carvedYu.webp", "hit": "tok2"},
+            {"at": 480, "do": "swing", "piece": "signR", "about": [0.86602, 0.79006], "angle": -1.8, "cycles": 2, "ms": 420, "sound": "creakS", "whole": true},
+            {"at": 480, "do": "chips", "to": "chipsR", "n": 2, "ms": 420},
+            {"at": 80, "do": "tween", "piece": "cloud3", "about": [0.52348, 0.08103], "ms": 700, "keys": [[0, 0.0221, 0.05709, 0, 1.04, 1.04], [1, 0.05525, 0.09945, 0, 1.09, 1.09, "inout"]], "keep": true, "whole": true}],
+          [{"at": 0, "do": "swing", "piece": "signL", "about": [0.68646, 0.80847], "angle": 2.6, "cycles": 2.5, "ms": 520, "sound": "clack", "whole": true},
+            {"at": 80, "do": "tween", "piece": "cloud3", "about": [0.52348, 0.08103], "ms": 700, "keys": [[0, 0.05525, 0.09945, 0, 1.09, 1.09], [1, 0.08564, 0.14549, 0, 1.14, 1.14, "inout"]], "keep": true, "whole": true}]
+        ],
+        "end": [
+          {"at": 0, "do": "tween", "piece": "puffA", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "puffB", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "feather", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "cloud3", "about": [0.52348, 0.08103], "ms": 760, "keys": [[0, 0.08564, 0.14549, 0, 1.14, 1.14], [0.5, 0.16575, 0.26703, -3, 1.4756, 1.4756, "inout"], [1, 0.25345, 0.42081, 0, 1.68175, 1.68175, "out"]], "keep": true, "sound": "whooshUp"},
+          {"at": 760, "do": "tween", "piece": "cloud3", "about": [0.52348, 0.08103], "ms": 600, "keys": [[0, 0.25345, 0.42081, 0, 1.68175, 1.68175], [0.15, 0.25345, 0.42081, 0, 1.8879, 1.37795, "inout"], [0.3, 0.25345, 0.42081, 0, 1.6275, 1.7577, "inout"], [0.45, 0.25345, 0.42081, 0, 1.9096, 1.3454, "inout"], [0.62, 0.25345, 0.42081, 0, 1.6058, 1.7577, "out"], [0.82, 0.25345, 0.43002, -3, 1.6275, 1.57325, "inout"], [1, 0.25345, 0.44107, -5, 1.6492, 1.4973, "inout"]], "keep": true, "sound": "rnPfft", "hitAt": 0.5, "hit": "rnSigh"},
+          {"at": 1060, "do": "arc", "piece": "puffA", "start": [0.75967, 0.56169], "to": [0.7942, 0.63996], "lift": 0.01, "grow": 2.0, "tilt": -8, "ease": "out", "fade": true, "ms": 460},
+          {"at": 1120, "do": "arc", "piece": "puffB", "start": [0.8011, 0.5663], "to": [0.83702, 0.63812], "lift": 0.012, "grow": 2.0, "tilt": 8, "ease": "out", "fade": true, "ms": 460},
+          {"at": 450, "do": "tween", "piece": "feather", "about": [0.67749, 0.36556], "ms": 1400, "keys": [[0, 0.01934, -0.32228, -25, 1, 1, "linear", 0], [0.14, 0.01796, -0.30755, -22, 1, 1, "linear", 1], [0.3, -0.01381, -0.23757, 28, 1, 1, "inout", 1], [0.48, 0.03108, -0.16759, -28, 1, 1, "inout", 1], [0.66, -0.00829, -0.08656, 24, 1, 1, "inout", 1], [0.82, 0.01519, -0.03683, -14, 1, 1, "inout", 1], [0.94, 0.0, -0.00829, 6, 1, 1, "out", 1], [1, 0.0, 0.0, 0, 1, 1, "inout", 1]], "keep": true, "sound": "flutter"},
+          {"at": 1890, "do": "tween", "piece": "shark3", "about": [0.37293, 0.64457], "ms": 450, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.2, 0.0, 0.00368, 0, 1.05, 0.94, "out"], [0.5, 0.0, -0.02394, 0, 0.97, 1.04, "inout"], [0.8, 0.0, 0.00184, 0, 1.03, 0.97, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "sound": "rnAha"},
+          {"at": 1890, "do": "tween", "piece": "feather", "about": [0.67749, 0.36556], "ms": 450, "keys": [[0, 0.0, 0.0, 0, 1, 1, "linear", 1], [0.2, 0.0, 0.00368, 0, 1, 1, "out", 1], [0.5, 0.0, -0.02394, 0, 1, 1, "inout", 1], [0.8, 0.0, 0.00184, 0, 1, 1, "inout", 1], [1, 0.0, 0.0, 0, 1, 1, "inout", 1]], "keep": true},
+          {"at": 2190, "do": "fade", "ms": 500}
+        ]
+      } },
+    {"type": "text", "image": "p4.webp", "text": "The little shark has a plan. He tickles the cloud with a feather. The cloud laughs and laughs!"},
+    {"type": "challenge", "image": "p5.webp", "subject": "english", "intro": "The feather works! A drop falls into the boy's cup. Make magic words for more rain!", "questions": [
+        {"play": "buildWord", "word": "sad", "about": "Sad is when you want to cry."},
+        {"play": "buildWord", "word": "cup", "about": "A cup is what you drink from."},
+        {"play": "buildWord", "word": "wet", "about": "Wet is how you feel in the rain."}
+      ],
+      "moment": {
+        "pieces": {
+          "sharkShadow5": {"img": "m-sharkShadow5.webp", "box": [0.72307, 0.86372, 0.18508, 0.04604], "crop": true, "gone": "m-sharkShadow5-gone.webp", "pivot": [0.81492, 0.88582]},
+          "cloud5": {"img": "m-cloud5.webp", "box": [0.25898, 0.00552, 0.21271, 0.19153], "crop": true, "gone": "m-cloud5-gone.webp", "pivot": [0.36602, 0.17956]},
+          "arm5": {"img": "m-arm5.webp", "box": [0.28729, 0.27624, 0.11948, 0.1639], "crop": true, "gone": "m-arm5-gone.webp", "pivot": [0.29834, 0.42173]},
+          "drop5": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "gone": "m-drop5-gone.webp", "pivot": [0.36395, 0.23757]},
+          "dropB": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.36395, 0.19521]},
+          "dropC": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.36395, 0.19521]},
+          "dropD": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.36395, 0.19521]},
+          "cupFront5": {"img": "m-cupFront5.webp", "box": [0.32666, 0.2919, 0.07597, 0.05064], "crop": true, "pivot": [0.29834, 0.42173]},
+          "feather5": {"img": "m-feather5.webp", "box": [0.62914, 0.21547, 0.0587, 0.15838], "crop": true, "gone": "m-feather5-gone.webp", "pivot": [0.67749, 0.36556], "group": "sharkg"},
+          "shark5": {"img": "m-shark5.webp", "box": [0.65746, 0.17956, 0.32873, 0.34346], "crop": true, "gone": "m-shark5-gone.webp", "pivot": [0.80801, 0.36832], "group": "sharkg"}
+        },
+        "places": {"cup": [0.36464, 0.3186]},
+        "each": [
+          [{"at": 0, "do": "tween", "piece": "sharkg", "about": [0.80801, 0.36832], "ms": 600, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, -0.00829, -4, 1, 1, "out"], [0.55, 0.0, 0.00368, 3, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true},
+            {"at": 0, "do": "tween", "piece": "feather5", "about": [0.67749, 0.36556], "ms": 600, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.2, 0.0, 0.0, -18, 1, 1, "out"], [0.45, 0.0, 0.0, 14, 1, 1, "inout"], [0.7, 0.0, 0.0, -9, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "flutter"},
+            {"at": 200, "do": "tween", "piece": "cloud5", "about": [0.36602, 0.17956], "ms": 520, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.2, 0.0, 0.0, -2, 1.07, 0.92], [0.45, 0.0, 0.0, 2, 0.96, 1.06, "inout"], [0.7, 0.0, 0.0, -1, 1.04, 0.95, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "rnGiggle"}],
+          [{"at": 0, "do": "arc", "piece": "drop5", "to": "cup", "lift": 0, "grow": 0.55, "ease": "in", "fade": true, "ms": 330, "hit": "rnPlink1"},
+            {"at": 310, "do": "tween", "piece": "arm5", "about": [0.29834, 0.42173], "ms": 440, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.01013, 4, 1, 1, "out"], [0.6, 0.0, -0.00276, -0.8, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "also": ["cupFront5"]}],
+          [{"at": 0, "do": "tween", "piece": "dropB", "about": [0.36395, 0.23757], "ms": 380, "hitAt": 0.94, "hit": "rnPlink2", "keys": [[0.0, 0.0, 0.0, 0, 0.4, 0.4, "linear", 1], [0.1, 0.0, 0.00123, 0, 0.6, 0.6, "linear", 1], [0.2, 0.0, 0.00494, 0, 0.8, 0.8, "linear", 1], [0.3, 0.0, 0.0111, 0, 1.0, 1.0, "linear", 1], [0.4, 0.0, 0.01974, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.03085, 0, 1.0, 1.0, "linear", 1], [0.6, 0.0, 0.04442, 0, 1.0, 1.0, "linear", 1], [0.7, 0.0, 0.06046, 0, 1.0, 1.0, "linear", 1], [0.8, 0.0, 0.07897, 0, 1.0, 1.0, "linear", 1], [0.9, 0.0, 0.09994, 0, 0.778, 0.778, "linear", 1], [1.0, 0.0, 0.12339, 0, 0.5, 0.5, "linear", 0]]},
+            {"at": 360, "do": "tween", "piece": "arm5", "about": [0.29834, 0.42173], "ms": 440, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.01013, 4, 1, 1, "out"], [0.6, 0.0, -0.00276, -0.8, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "also": ["cupFront5"]}]
+        ],
+        "end": [
+          {"at": 0, "do": "tween", "piece": "dropB", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropC", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropD", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "sharkShadow5", "about": [0.81492, 0.88582], "ms": 500, "keys": [[0, 0.0, 0.0, 0, 1, 1, "linear", 1], [1, 0.0, 0.0, 0, 0.6, 0.6, "out", 0]], "keep": true},
+          {"at": 0, "do": "tween", "piece": "sharkg", "about": [0.67749, 0.36556], "ms": 700, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.00967, 0.00921, 5, 1, 1, "inout"], [0.4, -0.08978, -0.16114, -14, 0.85, 0.85, "inout"], [0.75, -0.17265, -0.13812, -8, 0.68, 0.68, "out"], [1, -0.19406, -0.12431, 0, 0.62, 0.62, "out"]], "keep": true, "sound": "whooshUp"},
+          {"at": 700, "do": "tween", "piece": "feather5", "about": [0.67749, 0.36556], "ms": 330, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.5, 0.0, 0.0, -26, 1, 1, "out"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "sound": "flutter"},
+          {"at": 1000, "do": "tween", "piece": "feather5", "about": [0.67749, 0.36556], "ms": 330, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.5, 0.0, 0.0, -26, 1, 1, "out"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "sound": "flutter"},
+          {"at": 830, "do": "tween", "piece": "cloud5", "about": [0.36602, 0.17956], "ms": 820, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.14, 0.0, 0.0, -4, 1.08, 0.9], [0.3, 0.0, 0.0, 3, 0.96, 1.06, "inout"], [0.45, 0.0, 0.0, 4, 1.07, 0.91, "out"], [0.62, 0.0, 0.0, -3, 0.97, 1.05, "inout"], [0.8, 0.0, 0.0, 2, 1.03, 0.97, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "sound": "rnGiggle", "hitAt": 0.4, "hit": "rnGiggle"},
+          {"at": 1050, "do": "tween", "piece": "dropB", "about": [0.36395, 0.23757], "ms": 300, "hitAt": 0.94, "hit": "rnPlink3", "keys": [[0.0, 0.0, 0.0, 0, 0.4, 0.4, "linear", 1], [0.1, 0.0, 0.00123, 0, 0.6, 0.6, "linear", 1], [0.2, 0.0, 0.00494, 0, 0.8, 0.8, "linear", 1], [0.3, 0.0, 0.0111, 0, 1.0, 1.0, "linear", 1], [0.4, 0.0, 0.01974, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.03085, 0, 1.0, 1.0, "linear", 1], [0.6, 0.0, 0.04442, 0, 1.0, 1.0, "linear", 1], [0.7, 0.0, 0.06046, 0, 1.0, 1.0, "linear", 1], [0.8, 0.0, 0.07897, 0, 1.0, 1.0, "linear", 1], [0.9, 0.0, 0.09994, 0, 0.778, 0.778, "linear", 1], [1.0, 0.0, 0.12339, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1340, "do": "tween", "piece": "arm5", "about": [0.29834, 0.42173], "ms": 440, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.01013, 4, 1, 1, "out"], [0.6, 0.0, -0.00276, -0.8, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "also": ["cupFront5"]},
+          {"at": 1300, "do": "tween", "piece": "dropC", "about": [0.36395, 0.23757], "ms": 300, "hitAt": 0.94, "hit": "rnPlink4", "keys": [[0.0, 0.0, 0.0, 0, 0.4, 0.4, "linear", 1], [0.1, 0.0, 0.00123, 0, 0.6, 0.6, "linear", 1], [0.2, 0.0, 0.00494, 0, 0.8, 0.8, "linear", 1], [0.3, 0.0, 0.0111, 0, 1.0, 1.0, "linear", 1], [0.4, 0.0, 0.01974, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.03085, 0, 1.0, 1.0, "linear", 1], [0.6, 0.0, 0.04442, 0, 1.0, 1.0, "linear", 1], [0.7, 0.0, 0.06046, 0, 1.0, 1.0, "linear", 1], [0.8, 0.0, 0.07897, 0, 1.0, 1.0, "linear", 1], [0.9, 0.0, 0.09994, 0, 0.778, 0.778, "linear", 1], [1.0, 0.0, 0.12339, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1590, "do": "tween", "piece": "arm5", "about": [0.29834, 0.42173], "ms": 440, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.01013, 4, 1, 1, "out"], [0.6, 0.0, -0.00276, -0.8, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "also": ["cupFront5"]},
+          {"at": 1550, "do": "tween", "piece": "dropD", "about": [0.36395, 0.23757], "ms": 300, "hitAt": 0.94, "hit": "rnPlink5", "keys": [[0.0, 0.0, 0.0, 0, 0.4, 0.4, "linear", 1], [0.1, 0.0, 0.00123, 0, 0.6, 0.6, "linear", 1], [0.2, 0.0, 0.00494, 0, 0.8, 0.8, "linear", 1], [0.3, 0.0, 0.0111, 0, 1.0, 1.0, "linear", 1], [0.4, 0.0, 0.01974, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.03085, 0, 1.0, 1.0, "linear", 1], [0.6, 0.0, 0.04442, 0, 1.0, 1.0, "linear", 1], [0.7, 0.0, 0.06046, 0, 1.0, 1.0, "linear", 1], [0.8, 0.0, 0.07897, 0, 1.0, 1.0, "linear", 1], [0.9, 0.0, 0.09994, 0, 0.778, 0.778, "linear", 1], [1.0, 0.0, 0.12339, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1840, "do": "tween", "piece": "arm5", "about": [0.29834, 0.42173], "ms": 440, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.01013, 4, 1, 1, "out"], [0.6, 0.0, -0.00276, -0.8, 1, 1, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "also": ["cupFront5"]},
+          {"at": 1850, "do": "tween", "piece": "cloud5", "about": [0.36602, 0.17956], "ms": 400, "keys": [[0, 0.0, 0.0, 0, 1, 1], [1, 0.03798, -0.00552, 0, 1, 1, "inout"]], "keep": true},
+          {"at": 2200, "do": "fade", "ms": 500}
+        ]
+      } },
+    {"type": "challenge", "image": "p6.webp", "subject": "math", "intro": "Now the cloud floats over the garden. Help the cloud water the plants!", "item": "drop", "questions": [
+        {"play": "addSub", "op": "+", "a": 2, "b": 1, "say": "Add 1 more drop. How many now?"},
+        {"play": "addSub", "op": "+", "a": 3, "b": 5, "say": "Add 5 more drops. How many now?"},
+        {"play": "addSub", "op": "-", "a": 8, "b": 2, "say": "The plants drink 2 drops. How many are left?"}
+      ],
+      "moment": {
+        "pieces": {
+          "wet0": {"img": "m-wet0.webp", "box": [0.53936, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.55663, 0.85451]},
+          "wet1": {"img": "m-wet1.webp", "box": [0.55456, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.57182, 0.85451]},
+          "wet2": {"img": "m-wet2.webp", "box": [0.6471, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.66436, 0.85451]},
+          "wet3": {"img": "m-wet3.webp", "box": [0.66367, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.68094, 0.85451]},
+          "wet4": {"img": "m-wet4.webp", "box": [0.7424, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.75967, 0.85451]},
+          "wet5": {"img": "m-wet5.webp", "box": [0.75483, 0.84438, 0.03522, 0.02118], "crop": true, "pivot": [0.7721, 0.85451]},
+          "plant0": {"img": "m-plant0.webp", "box": [0.3087, 0.65746, 0.14157, 0.19705], "crop": true, "gone": "m-plant0-gone.webp", "pivot": [0.37086, 0.83978]},
+          "plant1": {"img": "m-plant1.webp", "box": [0.43923, 0.64917, 0.12431, 0.20534], "crop": true, "gone": "m-plant1-gone.webp", "pivot": [0.49862, 0.83978]},
+          "plant2": {"img": "m-plant2.webp", "box": [0.54972, 0.67311, 0.11257, 0.1814], "crop": true, "gone": "m-plant2-gone.webp", "pivot": [0.60773, 0.83978]},
+          "plant3": {"img": "m-plant3.webp", "box": [0.65055, 0.68324, 0.12362, 0.17127], "crop": true, "gone": "m-plant3-gone.webp", "pivot": [0.71478, 0.84254]},
+          "plant4": {"img": "m-plant4.webp", "box": [0.76865, 0.66483, 0.14157, 0.18969], "crop": true, "gone": "m-plant4-gone.webp", "pivot": [0.83909, 0.83978]},
+          "cloud6": {"img": "m-cloud6.webp", "box": [0.60359, 0.01013, 0.36395, 0.29834], "crop": true, "gone": "m-cloud6-gone.webp", "pivot": [0.79765, 0.29006]},
+          "dropS0": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.55663, 0.5046], "scale": 0.5},
+          "dropS1": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.57182, 0.5046], "scale": 0.5},
+          "dropS2": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.66436, 0.5046], "scale": 0.5},
+          "dropS3": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.68094, 0.5046], "scale": 0.5},
+          "dropS4": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.75967, 0.5046], "scale": 0.5},
+          "dropS5": {"img": "m-drop5.webp", "box": [0.34461, 0.19705, 0.03936, 0.07827], "crop": true, "pivot": [0.36395, 0.23757], "place": [0.7721, 0.5046], "scale": 0.5}
+        },
+        "places": {},
+        "each": [
+          [{"at": 0, "do": "tween", "piece": "cloud6", "about": [0.79765, 0.29006], "ms": 500, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.25, 0.0, 0.0, 0, 1.07, 0.9], [0.55, 0.0, 0.0, 0, 0.97, 1.04, "out"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "rnPfft"},
+            {"at": 160, "do": "tween", "piece": "plant4", "about": [0.83909, 0.83978], "ms": 520, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.18, 0.0, 0.0, 0, 0.99, 0.97, "inout"], [0.45, 0.0, 0.0, 3, 1.07, 1.07, "out"], [0.75, 0.0, 0.0, -0.9, 1.01, 1.01, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "rnPluck1"}],
+          [{"at": 0, "do": "tween", "piece": "cloud6", "about": [0.79765, 0.29006], "ms": 700, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.4, 0.0, 0.0, 0, 1.1, 1.1, "out"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "swell"}],
+          [{"at": 0, "do": "tween", "piece": "plant3", "about": [0.71478, 0.84254], "ms": 520, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.18, 0.0, 0.0, 0, 0.99, 0.97, "inout"], [0.45, 0.0, 0.0, 3, 1.06, 1.06, "out"], [0.75, 0.0, 0.0, -0.9, 1.01, 1.01, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "rnPluck2"},
+            {"at": 90, "do": "tween", "piece": "plant4", "about": [0.83909, 0.83978], "ms": 520, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.18, 0.0, 0.0, 0, 0.99, 0.97, "inout"], [0.45, 0.0, 0.0, 3, 1.06, 1.06, "out"], [0.75, 0.0, 0.0, -0.9, 1.01, 1.01, "inout"], [1, 0.0, 0.0, 0, 1, 1, "inout"]], "whole": true, "sound": "rnPluck1"}]
+        ],
+        "end": [
+          {"at": 0, "do": "tween", "piece": "wet0", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "wet1", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "wet2", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "wet3", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "wet4", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "wet5", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS0", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS1", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS2", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS3", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS4", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "dropS5", "ms": 1, "keep": true, "keys": [[0, 0, 0, 0, 1, 1, "linear", 0], [1, 0, 0, 0, 1, 1, "linear", 0]]},
+          {"at": 0, "do": "tween", "piece": "cloud6", "about": [0.79765, 0.29006], "ms": 560, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.5, -0.08166, 0.06768, 0, 0.95, 0.95, "inout"], [1, -0.14848, 0.2256, 0, 0.85, 0.85, "out"]], "keep": true, "sound": "whooshUp"},
+          {"at": 560, "do": "tween", "piece": "dropS3", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripA", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 860, "do": "tween", "piece": "wet3", "about": [0.68094, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 680, "do": "tween", "piece": "dropS4", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripB", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 980, "do": "tween", "piece": "wet4", "about": [0.75967, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 800, "do": "tween", "piece": "dropS1", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripA", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1100, "do": "tween", "piece": "wet1", "about": [0.57182, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 920, "do": "tween", "piece": "dropS5", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripB", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1220, "do": "tween", "piece": "wet5", "about": [0.7721, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 1040, "do": "tween", "piece": "dropS0", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripA", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1340, "do": "tween", "piece": "wet0", "about": [0.55663, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 1160, "do": "tween", "piece": "dropS2", "about": [0.36395, 0.23757], "ms": 330, "hitAt": 0.97, "hit": "rnDripB", "keys": [[0.0, 0.0, 0.0, 0, 0.9, 0.9, "linear", 1], [0.125, 0.0, 0.00541, 0, 0.942, 0.942, "linear", 1], [0.25, 0.0, 0.02164, 0, 0.983, 0.983, "linear", 1], [0.375, 0.0, 0.04869, 0, 1.0, 1.0, "linear", 1], [0.5, 0.0, 0.08656, 0, 1.0, 1.0, "linear", 1], [0.625, 0.0, 0.13524, 0, 1.0, 1.0, "linear", 1], [0.75, 0.0, 0.19475, 0, 1.0, 1.0, "linear", 1], [0.875, 0.0, 0.26508, 0, 0.847, 0.847, "linear", 1], [1.0, 0.0, 0.34622, 0, 0.5, 0.5, "linear", 0]]},
+          {"at": 1460, "do": "tween", "piece": "wet2", "about": [0.66436, 0.85451], "ms": 300, "keys": [[0, 0.0, 0.0, 0, 0.7, 0.7, "linear", 0], [1, 0.0, 0.0, 0, 1, 1, "out", 1]], "keep": true},
+          {"at": 1030, "do": "tween", "piece": "plant2", "about": [0.60773, 0.83978], "ms": 640, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.0, 0.0, 0, 1.03, 0.93, "inout"], [0.38, 0.0, 0.0, -18.2, 0.95, 1.37, "out"], [0.62, 0.0, 0.0, -12.6, 0.98, 1.2, "inout"], [0.82, 0.0, 0.0, -14.7, 0.97, 1.27, "inout"], [1, 0.0, 0.0, -14, 0.97, 1.25, "inout"]], "keep": true, "sound": "rnPluck1", "hitAt": 0.4},
+          {"at": 1180, "do": "tween", "piece": "plant1", "about": [0.49862, 0.83978], "ms": 640, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.0, 0.0, 0, 1.03, 0.93, "inout"], [0.38, 0.0, 0.0, -20.8, 0.95, 1.37, "out"], [0.62, 0.0, 0.0, -14.4, 0.98, 1.2, "inout"], [0.82, 0.0, 0.0, -16.8, 0.97, 1.27, "inout"], [1, 0.0, 0.0, -16, 0.97, 1.25, "inout"]], "keep": true, "sound": "rnPluck2", "hitAt": 0.4},
+          {"at": 1280, "do": "tween", "piece": "plant3", "about": [0.71478, 0.84254], "ms": 640, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.0, 0.0, 0, 1.03, 0.93, "inout"], [0.38, 0.0, 0.0, -13.0, 0.95, 1.37, "out"], [0.62, 0.0, 0.0, -9.0, 0.98, 1.2, "inout"], [0.82, 0.0, 0.0, -10.5, 0.97, 1.27, "inout"], [1, 0.0, 0.0, -10, 0.97, 1.25, "inout"]], "keep": true, "sound": "rnPluck3", "hitAt": 0.4},
+          {"at": 1400, "do": "tween", "piece": "plant0", "about": [0.37086, 0.83978], "ms": 640, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.0, 0.0, 0, 1.03, 0.93, "inout"], [0.38, 0.0, 0.0, -26.0, 0.95, 1.37, "out"], [0.62, 0.0, 0.0, -18.0, 0.98, 1.2, "inout"], [0.82, 0.0, 0.0, -21.0, 0.97, 1.27, "inout"], [1, 0.0, 0.0, -20, 0.97, 1.25, "inout"]], "keep": true, "sound": "rnPluck4", "hitAt": 0.4},
+          {"at": 1520, "do": "tween", "piece": "plant4", "about": [0.83909, 0.83978], "ms": 640, "keys": [[0, 0.0, 0.0, 0, 1, 1], [0.12, 0.0, 0.0, 0, 1.03, 0.93, "inout"], [0.38, 0.0, 0.0, 23.4, 0.95, 1.37, "out"], [0.62, 0.0, 0.0, 16.2, 0.98, 1.2, "inout"], [0.82, 0.0, 0.0, 18.9, 0.97, 1.27, "inout"], [1, 0.0, 0.0, 18, 0.97, 1.25, "inout"]], "keep": true, "sound": "rnPluck5", "hitAt": 0.4},
+          {"at": 1700, "do": "tween", "piece": "cloud6", "about": [0.79765, 0.29006], "ms": 400, "keys": [[0, -0.14848, 0.2256, 0, 0.85, 0.85], [0.35, -0.14848, 0.21639, 2, 0.88, 0.84, "out"], [0.7, -0.14848, 0.22836, -2, 0.84, 0.86, "inout"], [1, -0.14848, 0.2256, 0, 0.85, 0.85, "inout"]], "keep": true, "sound": "rnGiggle"},
+          {"at": 2100, "do": "fade", "ms": 500}
+        ]
+      } },
+    {"type": "text", "image": "p7.webp", "text": "The rain comes down at last! The plants get wet and stand up tall. The cloud is so happy!"}
+  ]
+}
