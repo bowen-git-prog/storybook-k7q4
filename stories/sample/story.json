@@ -1,0 +1,87 @@
+{
+  "id": "sample",
+  "title": "The Big Red Door",
+  "cover": "cover.webp",
+  "sticker": "sticker.webp",
+  "newHanzi": ["山", "水"],
+  "poem": {
+    "title": "饮湖上初晴后雨",
+    "dynasty": "宋",
+    "author": "苏轼",
+    "image": "poem.webp",
+    "lines": ["水光潋滟晴方好，", "山色空蒙雨亦奇。", "欲把西湖比西子，", "淡妆浓抹总相宜。"],
+    "pinyin": ["shuǐ guāng liàn yàn qíng fāng hǎo", "shān sè kōng méng yǔ yì qí", "yù bǎ xī hú bǐ xī zǐ", "dàn zhuāng nóng mǒ zǒng xiāng yí"],
+    "alive": [
+      { "region": [0.42, 0.46, 0.58, 0.44], "effect": "ripple" },
+      { "region": [0.08, 0.19, 0.92, 0.19], "effect": "mist" },
+      { "region": [0.16, 0.33, 0.84, 0.13], "effect": "glow" },
+      { "region": [0.5, 0.0, 0.5, 0.2], "effect": "drift" }
+    ]
+  },
+  "pages": [
+    { "type": "text", "image": "p1.webp", "text": "It is a hot day. A boy and his little shark want to swim." },
+    { "type": "text", "image": "p2.webp", "text": "The water is behind a big red door. The boy taps: tap, tap! The door wants three magic words." },
+    { "type": "challenge", "image": "p3.webp", "subject": "english", "intro": "Make the magic words.",
+      "questions": [
+        { "play": "buildWord", "word": "sad", "about": "Sad is when you want to cry." },
+        { "play": "buildWord", "word": "hat", "about": "A hat goes on your head." },
+        { "play": "buildWord", "word": "tap", "about": "A tap is a soft little knock." }
+      ],
+      "moment": {
+        "pieces": { "lock": { "img": "m-lock.webp", "gone": "m-lock-gone.webp", "box": [0.7251381, 0.3600368, 0.2051105, 0.2348066] } },
+        "places": { "seam": [0.926, 0.5] },
+        "each": [
+          [{ "at": 0, "do": "hop", "piece": "lock", "sound": "tap1" }],
+          [{ "at": 0, "do": "hop", "piece": "lock", "sound": "tap2" }],
+          [{ "at": 0, "do": "hop", "piece": "lock", "sound": "tap3", "height": 0.04 }]
+        ],
+        "end": [
+          { "at": 0, "do": "drop", "piece": "lock", "floor": 0.955, "sound": "click", "hit": "drop" },
+          { "at": 450, "do": "light", "box": [0.91, 0.14, 0.032, 0.8], "sound": "creak" },
+          { "at": 750, "do": "glow", "to": "seam", "size": 0.8, "sound": "swell" },
+          { "at": 1050, "do": "window", "to": "seam" }
+        ]
+      } },
+    { "type": "text", "image": "p4.webp", "text": "The door is open! A sad bug sits on a tall mountain. It is too hungry to talk." },
+    { "type": "challenge", "image": "p5.webp", "subject": "math", "intro": "The bug comes down to eat. Count out the apples!", "item": "apple",
+      "questions": [
+        { "play": "fillCount", "need": 3, "have": 0 },
+        { "play": "fillCount", "need": 5, "have": 1 },
+        { "play": "fillCount", "need": 6, "have": 1 }
+      ],
+      "moment": {
+        "pieces": { "bug": { "img": "m-bug.webp", "box": [0.6947514, 0.664825, 0.1705801, 0.2799263], "over": true } },
+        "places": { "mouth": [0.748, 0.80], "bug": [0.775, 0.80] },
+        "each": [
+          [{ "at": 0, "do": "fly", "from": "items", "to": "mouth", "land": "eat", "sound": "roll", "hit": "crunch" }, { "at": 600, "do": "chomp", "piece": "bug" }],
+          [{ "at": 0, "do": "fly", "from": "items", "to": "mouth", "land": "eat", "sound": "roll", "hit": "crunch" }, { "at": 600, "do": "chomp", "piece": "bug" }],
+          [{ "at": 0, "do": "fly", "from": "items", "to": "mouth", "land": "eat", "sound": "roll", "hit": "crunch" }, { "at": 600, "do": "chomp", "piece": "bug" }]
+        ],
+        "end": [
+          { "at": 0, "do": "window", "to": "bug" },
+          { "at": 600, "do": "hop", "piece": "bug", "height": 0.07, "sound": "boing" },
+          { "at": 1200, "do": "run", "piece": "bug", "path": [[0.69, 0.84], [0.62, 0.74], [0.74, 0.69], [0.9, 0.655]], "shrink": 0.25, "sound": "scuttle" }
+        ]
+      } },
+    { "type": "challenge", "image": "p6.webp", "subject": "chinese", "intro": "The bug knows the way. The two signs are empty. Write mountain and water!",
+      "questions": [
+        { "play": "traceHanzi", "char": "山", "help": 1 },
+        { "play": "traceHanzi", "char": "水", "help": 1 },
+        { "play": "hearHanzi", "char": "水", "options": ["山", "水"] }
+      ],
+      "moment": {
+        "places": { "sign1": [0.103, 0.57], "sign2": [0.795, 0.612] },
+        "each": [
+          [{ "at": 300, "do": "fly", "from": "written", "to": "sign1", "land": "stamp", "size": 0.07, "hit": "knock" }],
+          [{ "at": 300, "do": "fly", "from": "written", "to": "sign2", "land": "stamp", "size": 0.07, "hit": "knock" }],
+          [{ "at": 0, "do": "glow", "to": "sign2", "size": 0.24, "sound": "glow" }]
+        ],
+        "end": [
+          { "at": 0, "do": "glow", "to": "sign2", "size": 0.34, "sound": "glow" },
+          { "at": 400, "do": "ring", "to": "sign2", "size": 0.42, "sound": "splash" },
+          { "at": 700, "do": "window", "to": "sign2" }
+        ]
+      } },
+    { "type": "text", "image": "p7.webp", "text": "This way to the water! Splash! Thank you, little bug." }
+  ]
+}
